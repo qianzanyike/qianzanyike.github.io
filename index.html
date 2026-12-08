@@ -232,6 +232,11 @@
   .biz-card h3{font-family:"Noto Serif SC";font-size:20px;font-weight:700;margin-bottom:4px}
   .biz-card .en{font-size:12px;color:var(--ink-3);letter-spacing:.12em;display:block;margin-bottom:12px}
   .biz-card p{color:var(--ink-2);font-size:14px}
+  .more-actions{display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:16px}
+  /* 末位「更多定制服务」通栏 */
+  @media(min-width:981px){
+    .biz-card.is-more{grid-column:span 3}
+  }
 
   /* ===== Cases (案例) ===== */
   .cases{background:linear-gradient(180deg,var(--bg) 0%,var(--bg-2) 100%)}
@@ -364,6 +369,7 @@
       <a href="#about">关于千赞</a>
       <a href="#capability">核心能力</a>
       <a href="#business">业务领域</a>
+      <a href="pricing.html">服务套餐</a>
       <a href="#cases">项目实践</a>
       <a href="#news">动态观点</a>
       <a href="#audience">服务对象</a>
@@ -378,6 +384,7 @@
   <a href="#about">关于千赞</a>
   <a href="#capability">核心能力</a>
   <a href="#business">业务领域</a>
+  <a href="pricing.html">服务套餐</a>
   <a href="#cases">项目实践</a>
   <a href="#news">动态观点</a>
   <a href="#audience">服务对象</a>
@@ -531,7 +538,18 @@
         <div class="body">
           <h3>应用定制开发</h3>
           <span class="en">Custom Application Development</span>
-          <p>面向文旅场景的小程序、数据看板与业务系统定制开发，从需求梳理、设计到上线交付一站式负责，让方案真正落地可用。</p>
+          <p>官网、小程序、APP 与 AI 改造四条产品线，按交付复杂度分档定价：官网最轻，小程序次之，APP 更重，AI 改造最深；从入门到高阶逐级加深，可分阶段验收、按需升级。</p>
+        </div>
+      </div>
+      <div class="biz-card reveal d2">
+        <div class="ph">
+          <span class="tag">培训赋能</span>
+          <img src="assets/fde-training-live-web.jpg" alt="AI 落地培训 · 企业直播培训现场" loading="lazy" decoding="async" width="1200" height="900" />
+        </div>
+        <div class="body">
+          <h3>AI 落地培训</h3>
+          <span class="en">FDE · AI Implementation Training</span>
+          <p>面向企业与团队的 AI 落地实战培训：从业务场景识别、Prompt 与工作流搭建，到把 AI 真正接进日常业务流程，交付可直接使用的内部工具与操作手册。</p>
         </div>
       </div>
       <div class="biz-card reveal d2">
@@ -578,12 +596,15 @@
           <p>根据品牌调性与文化内核进行空间的定制化设计，让每一处细节都传递品牌的独特气质与价值主张。</p>
         </div>
       </div>
-      <div class="biz-card reveal d3" style="display:flex;align-items:center;justify-content:center;border-style:dashed;background:transparent">
+      <div class="biz-card is-more reveal d3" style="display:flex;align-items:center;justify-content:center;border-style:dashed;background:transparent">
         <div class="body" style="text-align:center">
           <h3 style="color:var(--gold-2)">更多定制服务</h3>
           <span class="en">CUSTOM ON DEMAND</span>
           <p>无论项目大小，我们提供按需定制的复合方案，让能力匹配场景。</p>
-          <a href="#contact" class="btn" style="margin-top:14px">咨询定制 →</a>
+          <div class="more-actions">
+            <a href="#contact" class="btn">咨询定制 →</a>
+            <a href="pricing.html" class="btn solid">查看服务套餐与报价 →</a>
+          </div>
         </div>
       </div>
     </div>
@@ -777,6 +798,7 @@
         <a href="#business">数据资产全链方案</a>
         <a href="#business">AIGC 创意设计</a>
         <a href="#business">应用定制开发</a>
+        <a href="pricing.html">服务套餐与报价</a>
         <a href="#business">景观 / 建筑 / 空间</a>
       </div>
       <div class="foot-col">
